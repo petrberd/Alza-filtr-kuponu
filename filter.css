@@ -1,0 +1,15 @@
+/* Only product cards marked by this extension are hidden. */
+#boxes .avf-hidden, .js-boxes .avf-hidden {
+  display: none !important;
+}
+#avf-panel {
+  display: block;
+  width: 100%;
+  box-sizing: border-box;
+  margin: 0 0 14px;
+}
+
+/* Only when Benefit sorting is active. The native DOM order is unchanged. */
+#boxes .avf-benefit-order, .js-boxes .avf-benefit-order {
+  order: var(--avf-benefit-order, 0) !important;
+}

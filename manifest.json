@@ -1,0 +1,39 @@
+{
+  "manifest_version": 3,
+  "name": "Alza – filtr výprodejových kupónů",
+  "short_name": "Alza kupóny",
+  "description": "Filtruje výprodejové kupóny 5–50 % a Benefit slevy. Řadí podle Benefit slev a načítá původní karty Alzy.",
+  "version": "1.6.0",
+  "permissions": [
+    "storage"
+  ],
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "action": {
+    "default_title": "Alza – filtr kupónů",
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://www.alza.cz/*",
+        "https://alza.cz/*"
+      ],
+      "js": [
+        "filter.js"
+      ],
+      "css": [
+        "filter.css"
+      ],
+      "run_at": "document_idle"
+    }
+  ]
+}
